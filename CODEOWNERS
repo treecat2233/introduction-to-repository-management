@@ -1,0 +1,3 @@
+# Core functionality - changes here should be rare!
+/src/app.py @treecat2233
+/src/backend/database.py @treecat2233
